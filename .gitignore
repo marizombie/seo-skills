@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.p12
+*.pem
+*.key
+
+# Dependencies and tool output
+node_modules/
+__pycache__/
+.playwright-mcp/
